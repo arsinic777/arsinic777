@@ -35,7 +35,7 @@ Tools and ideas I came up with, built with [Claude Code](https://claude.com/clau
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**linux-sherlock-kit**](https://github.com/arsinic777/linux-sherlock-kit) | One command to triage Hack The Box Sherlocks from Linux: extracts the evidence read-only, hashes it, detects the Windows artifacts, runs Hayabusa, Eric Zimmerman's tools and Volatility 3, and checks every result. Includes a 32-check test suite. | Bash |
+| [**linux-sherlock-kit**](https://github.com/arsinic777/linux-sherlock-kit) | One command to triage Hack The Box Sherlocks from Linux: extracts the evidence read-only, hashes it, detects the Windows artifacts, runs Hayabusa, Eric Zimmerman's tools and Volatility 3, and checks every result. Includes a 36-check test suite. | Bash |
 
 <br>
 
