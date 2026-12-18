@@ -35,7 +35,7 @@ Tools and ideas I came up with, built with [Claude Code](https://claude.com/clau
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**sherlock-triage**](https://github.com/arsinic777/sherlock-triage) | One command for Hack The Box Sherlocks on Linux: unzips the evidence read-only, detects what it is, runs Hayabusa, Eric Zimmerman's tools and Volatility, and hands back a sorted case folder. | Bash |
+| [**linux-sherlock-kit**](https://github.com/arsinic777/linux-sherlock-kit) | One command to triage Hack The Box Sherlocks from Linux: extracts the evidence read-only, hashes it, detects the Windows artifacts, runs Hayabusa, Eric Zimmerman's tools and Volatility 3, and checks every result. Includes a 32-check test suite. | Bash |
 
 <br>
 
@@ -60,5 +60,5 @@ Built entirely by hand, with no Claude Code and no AI. Things I designed and wro
 ### How this GitHub is organized
 
 - **Two kinds of projects.** Every public repo is tagged either `claude-code` or `hands-on`, and its README carries the matching badge.
-- **One naming style.** Repo names are lowercase with hyphens (`sherlock-triage`).
+- **One naming style.** Repo names are lowercase with hyphens (`linux-sherlock-kit`).
 - **Every public repo has** a one-line description, topics, and a README covering what it does, how to install it, and how to use it.
